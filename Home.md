@@ -27,4 +27,8 @@ For future development to this approach, see [Wiki](https://github.com/AdiChat/v
 
 # Contributions
 
-All contributions are welcomed. See all contributors [here]().
+All contributions are welcomed. ❤️ All contributors [here]()
+
+License: No Holds Bar 🗽 
+
+
