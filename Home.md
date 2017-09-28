@@ -27,7 +27,7 @@ For future development to this approach, see [Wiki](https://github.com/AdiChat/v
 
 # Contributions
 
-All contributions are welcomed. ❤️ All contributors [here]()
+All contributions are welcomed. ❤️ All contributors [here](https://github.com/AdiChat/vidsum/wiki/Contributors)
 
 License: No Holds Bar 🗽 
 
